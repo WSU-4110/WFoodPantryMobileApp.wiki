@@ -1,0 +1,3 @@
+Went over details of the UML assignment in the scrum, and updated each other on current status. We have also begun structuring the assignment for part 1 (to be brought to the next scrum), in hopes for clarifications in the lecture proceeding. Moving forward from there, we're aiming to have the UML assignment completed before the weekend is over.
+
+BEGIN ASSIGNMENT 3 SPRINT: The goal of the sprint: top compile UML/case diagram information and complete the drafting of the UML assignment tailored to our project's needs before the date  2/14/21
