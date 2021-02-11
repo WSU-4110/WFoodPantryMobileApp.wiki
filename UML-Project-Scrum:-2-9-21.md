@@ -1,0 +1,8 @@
+- Reiterating what we went over in the lab session today
+- Establishing needs for finishing UML part 1
+- Creating plan for the first project sprint
+- Beginning prep for W Pantry app mock up creation, while splitting responsibility among the group
+- Evaluating feedback for assignment 2 to incorporate into the project blueprint
+- Determined scrum roles: product owner - Andrew, scrum master- Sam
+- Scheduled meeting for presentation assignment duties
+- [4/4], +1 additional hour from usual hour long scrum time
