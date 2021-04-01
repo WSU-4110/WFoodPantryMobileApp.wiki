@@ -11,7 +11,7 @@
 - Static goal: Establish Firebase for in-app operations, and use skeleton information within it to allow testing of functions
 
 ## Group Task Assignments
-Sam: FR15, FR11, message staff button
-Joe: FR7, FR8, NR2, design database blueprint
-Chris: FR13, FR2, FR9
-Andrew: FR15, installation.md file creation
+- Sam: FR15, FR11, message staff button
+- Joe: FR7, FR8, NR2, design database blueprint
+- Chris: FR13, FR2, FR9
+- Andrew: FR15, installation.md file creation
