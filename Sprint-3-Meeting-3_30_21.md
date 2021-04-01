@@ -3,7 +3,7 @@
 - Shift focus of app communication between customers and pantry employees strictly to app
 - Establish weekly tasks for Sprint 3 work to prevent procrastination
 
-# Sprint 3 (6:30 - 7:30)
+# Sprint 3 Rollout (6:30 - 7:30)
 - Goal to establish foundational Firebase requirements
 - Re-prioritizing completion of function requirements and database functions
 - Established no foreseeable road blocks between now and Sprint 3 review
