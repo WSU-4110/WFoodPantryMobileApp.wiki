@@ -5,3 +5,4 @@ document bugs and resolution here
 * app crashed after adding new classes - resolved by Sam
 * contact page xml, string resources needed. no hard coding- resolved by Andrew
 * warning given on Junit 4 dependency, remove "+". do not resolve until testing assignment is complete - Andrew
+* emulator crashes randomly, fixed by wiping emulator data in SVC manager data - resolved by Andrew
