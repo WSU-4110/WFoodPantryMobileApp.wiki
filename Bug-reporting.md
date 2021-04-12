@@ -4,3 +4,4 @@ document bugs and resolution here
 * couldn't get sign in to work for user in main activity - resolved by Andrew
 * app crashed after adding new classes - resolved by Sam
 * contact page xml, string resources needed. no hard coding- resolved by Andrew
+* warning given on Junit 4 dependency, remove "+". do not resolve until testing assignment is complete - Andrew
