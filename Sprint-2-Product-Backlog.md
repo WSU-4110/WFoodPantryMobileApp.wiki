@@ -1,18 +1,13 @@
-FR1. App Initialization
-Completed, Chris
 FR2. Login/User Authentication UI
 
 
-Sub FR2.  Staff/Admin Login
-Completed,Sam
-Sub FR2. Logout/Exit
-Completed,Chris
+
 FR3. Splash page UI
-Completed, Chris
+
 FR4. Clients can view “about” organization information page UI.
-Completed, Chris
+
 FR5. Client can Input order
-Joe
+
 FR6. Client can select food from the dropdown menu
 
 
@@ -26,7 +21,7 @@ FR9. Client can view menu
 
 
 FR10. Client can view pantry contact information
-Completed, Andrew
+
 FR11. Accept client intake form
 
 
@@ -37,9 +32,9 @@ FR13. Update the menu
 
 
 FR14. Send order confirmation and pickup information.
-Sam
+
 FR15. Communicate Pantry news.
-Sam
+
 FR16. Review and approve applications
 
 
