@@ -7,6 +7,7 @@ document bugs and resolution here
 * warning given on Junit 4 dependency, remove "+". do not resolve until testing assignment is complete - Andrew
 * emulator crashes randomly, fixed by wiping emulator data in SVC manager data - resolved by Andrew
 * Can't instantiate test class for MenuPageTest, ContactPageTest, and FormPIProcessingTest classes---wrong test folder? andrew 
-* Staff could send message to database without recipient - resolved by Sam
+* Submit button on staff messaging did not actually submit the message - resolved by Sam
+* Staff could send message to database without multiple fields- resolved by Sam
 * Staff could send message to database without recipient being an email address - resolved by Sam
 * Message staff class for user crashed on startup - resolved by Sam
