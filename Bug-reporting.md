@@ -12,3 +12,4 @@ document bugs and resolution here
 * Staff could send message to database without recipient being an email address - resolved by Sam
 * Message staff class for user crashed on startup - resolved by Sam
 * User cannot see messages they are sent - Sam
+* Food menu could not be viewed in user view - resolved by Chris
