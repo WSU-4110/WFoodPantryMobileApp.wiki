@@ -15,7 +15,8 @@ document bugs and resolution here
 * Food menu could not be viewed in user view - resolved by Chris
 * FormPIProcessing was never used for the order form page - resolved by Joe (repurposed for the sign up function added)
 * Array item in FormOI was made, but not viewable - resolved by Joe (created array adapters for the items)
-* Unable to retrieve the "quantity" item from Firebase when querying for food - resolved by Joe (retrieval type was wrongly declared. Changed from String to Long
+* Unable to retrieve the "quantity" item from Firebase when querying for food - resolved by Joe (retrieval type was wrongly declared. Changed from String to Long)
 * Arrays could not be used to dynamically read menu objects from firebase - resolved by Joe (now utilizes dynamic lists to store values)
 * App crashed upon entering "FormOIProcessing" after menu integration - resolved by Joe (bound the file operations to proper XML objects)
 * FormPIProcessing after repurposing not able to communicate with Firebase - resolved by Sam
+* Navigation menu did not enter the order form when clicked - resolved by Joe (improper activity starting within nav_order in the menu file addressed)
