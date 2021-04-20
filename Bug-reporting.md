@@ -17,3 +17,5 @@ document bugs and resolution here
 * Array item in FormOI was made, but not viewable - resolved by Joe (created array adapters for the items)
 * Unable to retrieve the "quantity" item from Firebase when querying for food - resolved by Joe (retrieval type was wrongly declared. Changed from String to Long
 * Arrays could not be used to dynamically read menu objects from firebase - resolved by Joe (now utilizes dynamic lists to store values)
+* App crashed upon entering "FormOIProcessing" after menu integration - resolved by Joe (bound the file operations to proper XML objects)
+* FormPIProcessing after repurposing not able to communicate with Firebase - resolved by Sam
