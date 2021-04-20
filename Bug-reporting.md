@@ -13,3 +13,7 @@ document bugs and resolution here
 * Message staff class for user crashed on startup - resolved by Sam
 * User cannot see messages they are sent - Sam
 * Food menu could not be viewed in user view - resolved by Chris
+* FormPIProcessing was never used for the order form page - resolved by Joe (repurposed for the sign up function added)
+* Array item in FormOI was made, but not viewable - resolved by Joe (created array adapters for the items)
+* Unable to retrieve the "quantity" item from Firebase when querying for food - resolved by Joe (retrieval type was wrongly declared. Changed from String to Long
+* Arrays could not be used to dynamically read menu objects from firebase - resolved by Joe (now utilizes dynamic lists to store values)
